@@ -1,0 +1,37 @@
+# LICENSE
+
+## Machine-Learning-Engineer_5_Day_Part_5
+
+Copyright © 2026 Naeim Mousavi. All rights reserved.
+
+### Permission for Educational and Reference Use
+
+Permission is granted to view, study, reference, and use this material for personal, educational, and non-commercial learning purposes.
+
+When any portion of this work is referenced, adapted, or used for educational purposes, appropriate attribution must be given to:
+
+**Naeim Mousavi — 2026**
+
+### Restrictions
+
+The following uses are not permitted without prior written permission from the copyright holder:
+
+* Commercial use
+* Commercial redistribution
+* Selling this material or modified versions of it
+* Incorporating this material into a commercial product or service
+* Removing or altering the original copyright or attribution notice
+
+### Attribution
+
+Any permitted reference or educational use should clearly acknowledge the original author:
+
+**Naeim Mousavi, 2026**
+
+### No Warranty
+
+This material is provided for educational and reference purposes without warranty of any kind. The author is not responsible for any consequences resulting from the use of this material.
+
+For permissions beyond those granted above, please contact the copyright holder.
+
+Copyright © 2026 Naeim Mousavi. All rights reserved.
